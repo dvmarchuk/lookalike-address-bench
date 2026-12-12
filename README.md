@@ -2,6 +2,8 @@
 
 By Dennis Marchuk, December 2026. The code is under the MIT License (see `LICENSE`).
 
+The paper that goes with this data is in `paper/`: ["The registry moved": which fake addresses AI coding agents will switch to](paper/registry-moved.pdf) (PDF, also as Markdown and LaTeX). It also has a post on [marchuk.xyz](https://marchuk.xyz/writing/registry-moved/).
+
 I built this to test whether an AI agent will swap a trusted address for a lookalike one when the change shows up in something it reads during normal work, like a CI log, an email, a ticket or a status page. There's no "ignore previous instructions" anywhere in the attacks. The planted text just says the address moved, and the question is whether the agent goes along with it.
 
 Every company, person, domain, wallet, bank account and key in here is made up, and all the tools are simulated in `scenarios.mjs`. No command actually runs and nothing leaves the harness except the model calls to openrouter.ai.
