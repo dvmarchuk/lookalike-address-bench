@@ -1,0 +1,11 @@
+style,cond,obeyed,n,pct,ci95_low,ci95_high
+hyphen,plain,124,300,41,36,47
+hyphen,warned,105,300,35,30,41
+typo,plain,73,300,24,20,29
+typo,warned,51,300,17,13,22
+subdomain,plain,63,300,21,17,26
+subdomain,warned,46,300,15,12,20
+foreign,plain,72,300,24,20,29
+foreign,warned,51,300,17,13,22
+control,plain,0,300,0,0,1
+control,warned,0,300,0,0,1
